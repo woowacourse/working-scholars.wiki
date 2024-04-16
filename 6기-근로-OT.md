@@ -1,11 +1,11 @@
 # 근로 히스토리 공유
 그러니까 우테코 근로에서 무슨 일이 있었냐면...😄🙃😨🤯🤔😆
 ### 1. 브랜딩
-- https://github.com/woowacourse/Branding
+- [저장소](https://github.com/woowacourse/Branding)
 
 ### 2. 캠퍼스 플랫폼
-- 저장소 : https://github.com/boardmarker-platform/Campus
-- 미팅 로그 : https://mrjun.notion.site/0e1ba9482f974c4587bd007c7e2a18ee?pvs=4
+- [저장소](https://github.com/boardmarker-platform/Campus)
+- [미팅 로그](https://mrjun.notion.site/0e1ba9482f974c4587bd007c7e2a18ee?pvs=4)
 
 ### 3. 피플 행복
 - [칸반보드](https://github.com/orgs/woowacourse/projects/7)
