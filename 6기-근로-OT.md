@@ -8,7 +8,7 @@
 - 미팅 로그 : https://mrjun.notion.site/0e1ba9482f974c4587bd007c7e2a18ee?pvs=4
 
 ### 3. 피플 행복
-- [칸반보드] https://github.com/orgs/woowacourse/projects/7
+- [칸반보드](https://github.com/orgs/woowacourse/projects/7)
 
 ### 4. 학습 고도화
 - [칸반보드](https://github.com/orgs/woowacourse/projects/4)
