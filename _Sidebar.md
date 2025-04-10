@@ -1,7 +1,7 @@
 ## [[Home]]
 - [우아한테크코스 로고 이미지 모음 zip](https://github.com/woowacourse/working-scholars/wiki/%EC%9A%B0%EC%95%84%ED%95%9C%ED%85%8C%ED%81%AC%EC%BD%94%EC%8A%A4-%EB%A1%9C%EA%B3%A0-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EB%AA%A8%EC%9D%8C-zip)
 
-## [[근로 업무 가이드]]
+## [[[7기] 근로 업무 가이드]]
 
 ## [[업무 기획 문서]]
 
