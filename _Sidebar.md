@@ -13,4 +13,4 @@
 
 ## [[6기 회의록]]
 
-## [[7기 비품 목록]]
+## [[7기 비품 목록]](https://github.com/woowacourse/working-scholars/wiki/7%EA%B8%B0-%EB%B9%84%ED%92%88-%EB%AA%A9%EB%A1%9D)
