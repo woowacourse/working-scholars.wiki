@@ -6,7 +6,7 @@
 - [이벤트 근로 업무 가이드](https://github.com/woowacourse/working-scholars/wiki/%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EA%B7%BC%EB%A1%9C-%EC%97%85%EB%AC%B4-%EA%B0%80%EC%9D%B4%EB%93%9C)
 - [[학습 근로 업무 가이드]]
   - [[테코톡 진행 가이드]]
-  - [론칭 페스티벌 및 최종 데모데이 가이드](https://github.com/woowacourse/working-scholars/wiki/%EB%A1%A0%EC%B9%AD-%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C-%EB%B0%8F-%EC%B5%9C%EC%A2%85-%EB%8D%B0%EB%AA%A8%EB%8D%B0%EC%9D%B4-%EC%9D%B8%EC%88%98%EC%9D%B8%EA%B3%84)
+  - [론칭 페스티벌 및 최종 데모데이 가이드](https://github.com/woowacourse/working-scholars/wiki/%EB%A1%A0%EC%B9%AD-%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C-%EB%B0%8F-%EC%B5%9C%EC%A2%85-%EB%8D%B0%EB%AA%A8%EB%8D%B0%EC%9D%B4-%EA%B0%80%EC%9D%B4%EB%93%9C)
 
 ## [[업무 기획 문서]]
 
