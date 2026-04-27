@@ -11,7 +11,7 @@
 
 ## [[업무 기획 문서]]
 
-## [[8기 회의록]](https://github.com/woowacourse/working-scholars/wiki/%23-8%EA%B8%B0-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+## [8기 회의록](https://github.com/woowacourse/working-scholars/wiki/%23-8%EA%B8%B0-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 ## [[7기 회의록]]
 
